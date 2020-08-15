@@ -1,1 +1,0 @@
-Welcome to concurrent update on one record.
